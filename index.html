@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auth Cart App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>🛒 Simple Auth & Cart App</h2>
+<div class="auth" id="authBox">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="registerUser()">Register</button>
+  <button onclick="loginUser()">Login</button>
+  <p id="message"></p>
+</div>
+<div class="app" id="appBox">
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="Search products..." onkeyup="filterProducts()">
+    <button onclick="logoutUser()">Logout</button>
+  </div>
+  <div id="products" class="products"></div>
+  <h3>🛍 Cart</h3>
+  <div id="cart"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
